@@ -1,0 +1,67 @@
+# Python bytecode files
+*.pyc
+*.pyo
+__pycache__/
+
+# Virtual environment directories
+venv/
+env/
+.venv/
+ENV/
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+*.tar.gz
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.vscode/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environment files
+.env
+*.env
+
+# Pytest
+.cache/
+
+# Coverage reports
+.coverage
+.coverage.*
+*.coverage.*
+*.hypothesis/
+
+# Mypy
+.mypy_cache/
+
+# Pyre type checker
+.pyre/
+
+# Flask/Django instance folder
+instance/
+*.db
+*.sqlite3
+
+# Pycharm
+.idea/
+
+# MacOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Logs
+*.log
+
+# Python packaging
+pip-log.txt
+pip-delete-this-directory.txt
